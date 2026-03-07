@@ -138,6 +138,6 @@ Visit `http://localhost:8000/docs` for interactive Swagger UI with all endpoints
 
 ## 👨‍💻 Presented By
 
-**Aditya Shirsatrao & Team**  
+**Aditya Shirsatrao & Pratik Amane**  
 AI-Based Medicine Expiry Tracking System  
 Idea Presentation Competition
